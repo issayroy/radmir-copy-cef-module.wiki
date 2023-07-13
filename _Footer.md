@@ -1,0 +1,1 @@
+Powered by [CuatexDev](vk.com/cuatex_dev)
