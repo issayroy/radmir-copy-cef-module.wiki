@@ -1,1 +1,1 @@
-Powered by [CuatexDev](vk.com/cuatex_dev)
+Powered by [CuatexDev](https://vk.com/cuatex_dev)
